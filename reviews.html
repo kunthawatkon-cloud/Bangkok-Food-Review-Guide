@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>รีวิว - Bangkok Food Review Guide</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Bangkok Food Review Guide</div>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="categories.html">หมวดร้าน</a></li>
+          <li><a class="active" href="reviews.html">รีวิว</a></li>
+          <li><a href="about.html">เกี่ยวกับ</a></li>
+          <li><a href="contact.html">ติดต่อ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>รีวิวร้านอาหารในกรุงเทพ</h1>
+      <p>คัดร้านที่มีอยู่จริงในกรุงเทพ พร้อมย่าน ราคาโดยประมาณ และปุ่มค้นหารีวิวต่อใน Google Maps</p>
+    </div>
+  </section>
+
+  <section class="review-controls-section">
+    <div class="container">
+      <div class="review-controls-header">
+        <h2>ค้นหาและกรองรีวิวร้านอาหาร</h2>
+        <p>เลือกหมวดร้านที่ต้องการ หรือพิมพ์ชื่อร้าน / ย่าน / เมนูเด่น เพื่อค้นหาได้ทันที</p>
+      </div>
+
+      <div class="review-toolbar">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input id="reviewSearch" type="text" placeholder="ค้นหาชื่อร้าน ย่าน หรือเมนูเด่น..." aria-label="ค้นหาชื่อร้านอาหาร" />
+        </div>
+        <div class="review-results" id="reviewResults">กำลังแสดง 50 ร้าน</div>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="ทั้งหมด">ทั้งหมด</button>
+        <button class="filter-btn" data-filter="คาเฟ่บรรยากาศดี">คาเฟ่</button>
+        <button class="filter-btn" data-filter="อาหารไทย">อาหารไทย</button>
+        <button class="filter-btn" data-filter="อาหารญี่ปุ่น">ญี่ปุ่น</button>
+        <button class="filter-btn" data-filter="ปิ้งย่างและชาบู">ปิ้งย่าง/ชาบู</button>
+        <button class="filter-btn" data-filter="ของหวานและเบเกอรี">ของหวาน</button>
+        <button class="filter-btn" data-filter="ร้านราคาประหยัด">ราคาประหยัด</button>
+        <button class="filter-btn" data-filter="อาหารจีน">อาหารจีน</button>
+        <button class="filter-btn" data-filter="อาหารอิตาลี">อาหารอิตาลี</button>
+        <button class="filter-btn" data-filter="อาหารเกาหลี">อาหารเกาหลี</button>
+        <button class="filter-btn" data-filter="อาหารทะเล">อาหารทะเล</button>
+      </div>
+
+      <div class="review-note">
+        ข้อมูลในหน้านี้เป็นร้านจริงในกรุงเทพ และเพิ่มปุ่ม <strong>ดูรีวิวใน Google Maps</strong> ให้ทุกการ์ดแล้ว เพื่อให้กดเช็กรีวิวล่าสุดได้ทันที
+      </div>
+    </div>
+  </section>
+
+  <section class="review-section">
+    <div class="container" id="reviewsContainer"></div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-box footer-brand">
+        <h3>โซเชียลมีเดีย</h3>
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://line.me" target="_blank" rel="noopener" aria-label="LINE"><i class="fa-brands fa-line"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-box">
+        <h3>ติดต่อเรา</h3>
+        <p>LINE: @BangkokFoodReviewGuide</p>
+        <p>Instagram: @BangkokFoodReviewGuide.store</p>
+        <p>โทร: 08x-xxx-xxxx</p>
+      </div>
+
+      <div class="footer-box">
+        <h3>เมนู</h3>
+        <ul>
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="categories.html">หมวดร้าน</a></li>
+          <li><a href="reviews.html">รีวิว</a></li>
+          <li><a href="about.html">เกี่ยวกับ</a></li>
+          <li><a href="contact.html">ติดต่อ</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Bangkok Food Review Guide. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

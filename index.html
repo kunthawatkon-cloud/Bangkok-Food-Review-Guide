@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bangkok Food Review Guide</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Bangkok Food Review Guide</div>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="active">หน้าแรก</a></li>
+          <li><a href="categories.html">หมวดร้าน</a></li>
+          <li><a href="reviews.html">รีวิว</a></li>
+          <li><a href="about.html">เกี่ยวกับ</a></li>
+          <li><a href="contact.html">ติดต่อ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="home-banner" aria-label="แบนเนอร์หน้าแรก">
+    <div class="banner-slider" id="banner-slider">
+      <div class="banner-slide active" style="background-image: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80');">
+        <div class="container banner-content">
+          <p class="hero-kicker">ค้นหาร้านอาหารที่ใช่สำหรับทุกมื้อ</p>
+          <h1>รีวิวและแนะนำร้านอาหารน่าไป<br>ครบทั้งคาเฟ่ ของคาว ของหวาน และร้านเด็ดประจำวัน</h1>
+          <p class="hero-text">รวมร้านอาหารยอดนิยมหลากหลายหมวดหมู่ พร้อมรีวิวสั้น ๆ ราคาโดยประมาณ และจุดเด่นของแต่ละร้าน เพื่อช่วยให้คุณเลือกร้านได้ง่ายขึ้น</p>
+          <div class="hero-buttons">
+            <a href="reviews.html" class="btn">ดูรีวิวทั้งหมด</a>
+            <a href="categories.html" class="btn btn-outline">ดูหมวดร้าน</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="banner-slide" style="background-image: linear-gradient(rgba(0,0,0,.48), rgba(0,0,0,.48)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80');">
+        <div class="container banner-content">
+          <p class="hero-kicker">ร้านบรรยากาศดีสำหรับทุกโอกาส</p>
+          <h2>คัดร้านยอดนิยม<br>ดูง่ายทั้งบน Desktop, Tablet และ Mobile</h2>
+          <p class="hero-text">เลือกดูหมวดร้าน รีวิว และข้อมูลติดต่อได้สะดวกในทุกอุปกรณ์ พร้อมเลย์เอาต์ที่ปรับอัตโนมัติตามขนาดหน้าจอ</p>
+        </div>
+      </div>
+
+      <div class="banner-slide" style="background-image: linear-gradient(rgba(0,0,0,.50), rgba(0,0,0,.50)), url('https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=1600&q=80');">
+        <div class="container banner-content">
+          <p class="hero-kicker">ร้านแนะนำประจำสัปดาห์</p>
+          <h2>อัปเดตร้านเด็ด<br>พร้อมรีวิวอ่านง่ายและดูสบายตา</h2>
+          <p class="hero-text">ดีไซน์ใหม่เน้นความชัดเจน ภาพสวย และการใช้งานลื่นไหล เพื่อให้การเลือกร้านอร่อยเป็นเรื่องง่ายขึ้น</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="banner-dots" id="banner-dots" aria-label="ตัวบอกตำแหน่งสไลด์">
+      <button class="dot active" data-slide="0" aria-label="สไลด์ 1"></button>
+      <button class="dot" data-slide="1" aria-label="สไลด์ 2"></button>
+      <button class="dot" data-slide="2" aria-label="สไลด์ 3"></button>
+    </div>
+  </section>
+
+  <section class="hero-stats-section">
+    <div class="container hero-stats">
+      <div class="stat-box">
+        <h3>10+</h3>
+        <p>หมวดร้านอาหาร</p>
+      </div>
+      <div class="stat-box">
+        <h3>50+</h3>
+        <p>ร้านแนะนำ</p>
+      </div>
+      <div class="stat-box">
+        <h3>4.5★</h3>
+        <p>คะแนนรีวิวเฉลี่ย</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="category-home-section">
+    <div class="container">
+      <h2 class="section-title">หมวดร้านอาหารยอดนิยม</h2>
+      <p class="section-subtitle">
+        เลือกดูร้านตามสไตล์ที่คุณชอบ เพื่อให้หาร้านได้ตรงกับโอกาสและความต้องการมากที่สุด
+      </p>
+
+      <div class="category-grid home-category-grid">
+        <div class="category-card">
+          <h3>คาเฟ่บรรยากาศดี</h3>
+          <p>เหมาะสำหรับนั่งชิลถ่ายรูปและ ดื่มกาแฟในวันสบายๆ</p>
+        </div>
+
+        <div class="category-card">
+          <h3>อาหารไทย</h3>
+          <p>เมนูไทยรสเข้มข้น อร่อยคุ้นเคย เหมาะกับทุกวัย</p>
+        </div>
+
+        <div class="category-card">
+          <h3>อาหารญี่ปุ่น</h3>
+          <p>ซูชิ ราเมง ดงบุริ และเมนูยอดนิยมหลากหลาย</p>
+        </div>
+
+        <div class="category-card">
+          <h3>ปิ้งย่างและชาบู</h3>
+          <p>เหมาะสำหรับมื้อสังสรรค์กับเพื่อนและครอบครัว</p>
+        </div>
+
+        <div class="category-card">
+          <h3>ของหวานและเบเกอรี</h3>
+          <p>รวมร้านเค้ก ไอศกรีม ขนมหวาน และเครื่องดื่มน่าลอง</p>
+        </div>
+
+        <div class="category-card">
+          <h3>อาหารทะเล</h3>
+          <p>ซีฟู้ดสดใหม่ ทั้งกุ้ง ปู ปลา และเมนูทะเลครบถ้วน</p>
+        </div>
+      </div>
+
+      <div class="center-button top-space">
+        <a href="categories.html" class="btn">ดูหมวดร้านทั้งหมด</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="highlight-section">
+  <div class="container">
+    <h2 class="section-title">ร้านแนะนำประจำสัปดาห์</h2>
+    <p class="section-subtitle">
+      เปลี่ยนเป็นร้านจริงในกรุงเทพ พร้อมย่านและราคาโดยประมาณ เพื่อให้เอาไปพรีเซนต์หรือส่งงานต่อได้ง่ายขึ้น
+    </p>
+
+    <div class="review-grid weekly-review-grid">
+      <div class="review-card weekly-card">
+        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1000&q=80" alt="Factory Coffee">
+        <div class="review-content">
+          <span class="tag">คาเฟ่ / พญาไท</span>
+          <h3>Factory Coffee</h3>
+          <p>คาเฟ่ specialty coffee ชื่อดัง เหมาะกับสายกาแฟจริงจัง</p>
+          <p><strong>ราคา:</strong> 100 - 250 บาท</p>
+        </div>
+      </div>
+
+      <div class="review-card weekly-card">
+        <img src="https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?auto=format&fit=crop&w=1000&q=80" alt="เจ๊ไฝ">
+        <div class="review-content">
+          <span class="tag">อาหารไทย / ประตูผี</span>
+          <h3>เจ๊ไฝ</h3>
+          <p>ร้านดังระดับมิชลิน เมนูเด่นคือไข่เจียวปูและผัดขี้เมาทะเล</p>
+          <p><strong>ราคา:</strong> 300 - 1500 บาท</p>
+        </div>
+      </div>
+
+      <div class="review-card weekly-card">
+        <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1000&q=80" alt="Sushi Hiro">
+        <div class="review-content">
+          <span class="tag">อาหารญี่ปุ่น / อารีย์</span>
+          <h3>Sushi Hiro</h3>
+          <p>ร้านญี่ปุ่นยอดนิยมที่เด่นทั้งซูชิ ซาชิมิ และข้าวหน้าปลา</p>
+          <p><strong>ราคา:</strong> 350 - 1200 บาท</p>
+        </div>
+      </div>
+
+      <div class="review-card weekly-card">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=80" alt="Peppina">
+        <div class="review-content">
+          <span class="tag">อาหารอิตาลี / สุขุมวิท</span>
+          <h3>Peppina</h3>
+          <p>พิซซ่าเตาถ่านสไตล์นาโปลีชื่อดัง เหมาะกับสายชีสและพิซซ่า</p>
+          <p><strong>ราคา:</strong> 250 - 800 บาท</p>
+        </div>
+      </div>
+
+      <div class="review-card weekly-card">
+        <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1000&q=80" alt="Somboon Seafood">
+        <div class="review-content">
+          <span class="tag">อาหารทะเล / สุรวงศ์</span>
+          <h3>Somboon Seafood</h3>
+          <p>ร้านซีฟู้ดชื่อดังที่หลายคนชอบสั่งปูผัดผงกะหรี่และต้มยำ</p>
+          <p><strong>ราคา:</strong> 300 - 1000 บาท</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="center-button top-space">
+      <a href="reviews.html" class="btn">ดูรีวิวทั้งหมด</a>
+    </div>
+  </div>
+</section>
+
+  <section class="why-choose-section">
+    <div class="container">
+      <h2 class="section-title">ทำไมต้องเลือกดูร้านจากเว็บนี้</h2>
+      <p class="section-subtitle">
+        เพราะเราออกแบบให้ดูง่าย อ่านสบาย และช่วยให้เลือกมื้ออร่อยได้เร็วขึ้น
+      </p>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <h3>รีวิวอ่านง่าย</h3>
+          <p>สรุปข้อมูลร้านแบบกระชับ เข้าใจง่าย และเห็นจุดเด่นชัดเจน</p>
+        </div>
+
+        <div class="why-card">
+          <h3>แยกหมวดชัดเจน</h3>
+          <p>ค้นหาร้านได้ง่าย ไม่ว่าจะอยากกินอาหารไทย ญี่ปุ่น คาเฟ่ หรือของหวาน</p>
+        </div>
+
+        <div class="why-card">
+          <h3>เหมาะกับทุกโอกาส</h3>
+          <p>ทั้งมื้อเร่งด่วน มื้อชิลกับเพื่อน หรือร้านสำหรับครอบครัว</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-box footer-brand">
+        <h3>โซเชียลมีเดีย</h3>
+        <div class="social-icons">
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://line.me" target="_blank" rel="noopener" aria-label="LINE"><i class="fa-brands fa-line"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-box">
+        <h3>ติดต่อเรา</h3>
+        <p>LINE: @BangkokFoodReviewGuide</p>
+        <p>Instagram: @BangkokFoodReviewGuide.store</p>
+        <p>โทร: 08x-xxx-xxxx</p>
+      </div>
+
+      <div class="footer-box">
+        <h3>เมนู</h3>
+        <ul>
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="categories.html">หมวดร้าน</a></li>
+          <li><a href="reviews.html">รีวิว</a></li>
+          <li><a href="about.html">เกี่ยวกับ</a></li>
+          <li><a href="contact.html">ติดต่อ</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Bangkok Food Review Guide. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
